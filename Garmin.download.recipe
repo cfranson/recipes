@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
     <key>Description</key>
-    <string>Downloads the latest Garmin Express Software for OSX.</string>
+    <string>Downloads the latest Garmin Express Software for macOS.</string>
     <key>Identifier</key>
     <string>com.github.cfranson.download.Garmin</string>
     <key>Input</key>
